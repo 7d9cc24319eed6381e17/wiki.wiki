@@ -3,7 +3,7 @@
 * [What is Prove or Improve](https://github.com/7d9cc24319eed6381e17/wiki/wiki#what-is-prove-or-improve)
 * [How it works?](https://github.com/7d9cc24319eed6381e17/wiki/wiki/Home/_edit#how-it-works)
 
-## What isWhat is Prove or Improve forprove?
+## What is Prove or Improve?
 
 Many people have a huge number of ambitions and goals, but only a few do. Everyone needs motivation.
 Prove or improve is a web application, the main purpose of which is to help people achieve their goals. 
