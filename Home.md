@@ -10,3 +10,4 @@ Prove or improve is a web application, the main purpose of which is to help peop
 
 ## How it works?
 
+For example, you want to run a marathon, but the current physical training does not allow this and you need to train constantly. In order not to give up training, you need something to motivate you. Money as motivation. You bet that you will be able to reach your goal in a certain time. In case you have confirmed your result, your money is returned to you, if not, they are transferred to one of the charitable funds.
