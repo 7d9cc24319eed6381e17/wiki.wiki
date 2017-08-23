@@ -1,7 +1,7 @@
 # 7d9cc24319eed6381e17
 
 * [What is Prove or Improve](https://github.com/7d9cc24319eed6381e17/wiki/wiki#what-is-prove-or-improve)
-* [How it works?](https://github.com/7d9cc24319eed6381e17/wiki/wiki/Home/_edit#how-it-works)
+* [How it works?](https://github.com/7d9cc24319eed6381e17/wiki/wiki#how-it-works)
 
 ## What is Prove or Improve?
 
