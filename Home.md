@@ -1,5 +1,3 @@
-![](http://r70.cooltext.com/rendered/cooltext255883870334045.gif)
-
 * [What is Prove or Improve?](https://github.com/7d9cc24319eed6381e17/wiki/wiki#what-is-prove-or-improve)
 * [What is Prove or Improve for?](https://github.com/7d9cc24319eed6381e17/wiki/wiki#what-is-prove-or-improve-for)
 
